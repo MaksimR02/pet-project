@@ -1,0 +1,10 @@
+:root {
+    /*color*/
+    --color-primary: #222222;
+    --color-secondary: #FFFFFF;
+    
+    /*fonts*/
+    --font-family: "Mulish", sans-serif;
+    --second-family: "Oswald", sans-serif;
+
+}

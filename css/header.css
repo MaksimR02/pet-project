@@ -1,0 +1,26 @@
+.container-header {
+    height: 60px;
+    padding: 0 21px;
+    background-color: var(--color-primary);
+    color: var(--color-secondary);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-bar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+}
+
+.nav-bar div{
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-size: 16;
+    line-height: 150%;
+    text-transform: uppercase;
+    text-align: center;
+    color: var(--color-secondary);
+}
