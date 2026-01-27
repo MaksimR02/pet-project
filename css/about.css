@@ -1,0 +1,28 @@
+.about{
+    display: flex;
+    gap: 40px;
+    
+}
+
+.content-about{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.desc-about{
+    min-width: 0;
+}
+
+.img-about{
+    flex-shrink: 0;
+    flex: 0 0 auto;
+}
+
+.text-about{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}

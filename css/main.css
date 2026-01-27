@@ -2,6 +2,7 @@
 @import url(header.css);
 @import url(variables.css);
 @import url(hero.css);
+@import url(about.css);
 
 
 .container{
@@ -15,4 +16,25 @@
     font-size: 16px;
     line-height: 150%;
     color: var(--color-secondary);
+}
+
+.section-indent{
+    padding: 60px 20px;
+}
+
+.black-typography-desc{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--color-primary);
+}
+
+.black-typography-title{
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-size: 32px;
+    line-height: 125%;
+    text-transform: uppercase;
+    color: var(--color-primary);
 }
