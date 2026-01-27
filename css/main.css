@@ -1,8 +1,18 @@
 @import url(reset.css);
 @import url(header.css);
 @import url(variables.css);
+@import url(hero.css);
+
 
 .container{
     max-width: 1440px;
     margin: 0 auto;
+}
+
+.text{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--color-secondary);
 }

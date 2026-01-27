@@ -1,0 +1,132 @@
+.hero {
+    background-color: var(--color-primary);
+    display: flex;
+    padding-right: 20px;
+}
+
+.container-tool-hero {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 160px;
+    margin-top: 160px;
+}
+
+.left-side {
+    writing-mode: vertical-lr;
+    transform: rotate(180deg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 13px;
+    padding: 60px 20px;
+}
+
+.left-side-top,
+.left-side-bottom {
+    writing-mode: vertical-lr;
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 12px;
+    line-height: 133%;
+}
+
+.left-side div {
+    color: var(--color-secondary);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-side {
+    display: flex;
+    gap: 68px;
+}
+
+.divider {
+    width: 1px;
+    height: 100%;
+    background-color: var(--color-secondary);
+    flex: 1;
+}
+
+.hero-content {
+    color: var(--color-secondary);
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding-left: 40px;
+
+}
+
+
+.hero-stats-container {
+    display: flex;
+    gap: 60px;
+}
+
+.hero-stats {
+    display: flex;
+}
+
+.hero-stat {
+    display: flex;
+    flex-direction: column;
+}
+
+.hero-title {
+    font-family: var(--second-family);
+    font-weight: 300;
+    font-size: 116px;
+    line-height: 114%;
+    text-transform: uppercase;
+    color: var(--color-secondary);
+}
+
+.hero-title span {
+    display: block;
+}
+
+
+.hero-stat-number {
+    font-family: var(--second-family);
+    font-weight: 300;
+    font-size: 48px;
+    line-height: 113%;
+    text-transform: uppercase;
+    color: var(--color-secondary);
+    padding: 0 0 8px 8px;
+}
+
+.hero-subtitle {
+    font-family: var(--second-family);
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 140%;
+    text-transform: uppercase;
+    color: var(--color-secondary);
+}
+
+.container-scroll-down {
+    display: flex;
+    gap: 8px;
+    padding: 0 0 60px 40px;
+}
+
+.tool-scroll {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--color-secondary);
+}
+
+.container-profile {
+    padding: 60px 0 60px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: right;
+    align-items: end;
+}
